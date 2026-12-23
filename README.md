@@ -1,4 +1,4 @@
-# NO-REGEX SPLIT DECODER: translate-split counts + cached count ints + in-place bytearray decode 868,001 pairs/10 tests, 100k pairs to 1,000,000 letters, 0.162s vs 0.224s plain split-join locally, 1 import
+# NO-REGEX SPLIT DECODER: translate-split counts + cached count ints + in-place bytearray decode 868,001 pairs/10 tests, 100k pairs to 1,000,000 letters, 0.162s vs 0.224s plain split-join, 1 import
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
 [![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/Bradestudio/rle-decoder-dec23/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/leaderboard)
